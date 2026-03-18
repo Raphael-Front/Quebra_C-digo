@@ -1,0 +1,496 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Estrutura geral ===== */
+body {
+    font-family: 'Roboto', 'Sofia Sans', sans-serif;
+    color: #fff;
+    background: linear-gradient(180deg,
+    #0A0F2C 0%,
+    #111A3A 20%,
+    #1C2E6C 45%,
+    #3A1F78 70%,
+    #5C2D91 100%);
+    min-height: 100vh;
+    padding-left: 120px;
+    overflow-y: auto; /* ✅ CORRIGIDO: Agora permite scroll vertical */
+}
+
+h2 {
+    margin-top: 15px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+}
+
+.container a {
+    text-decoration: none;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100px;
+    height: 100vh;
+    padding: 20px 0;
+    background: rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.sidebar .profile-icon {
+    width: 23px;
+    height: 23px;
+    background: #BABABA;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.sidebar p {
+    font-size: 12px;
+    color: #BABABA;
+    margin-bottom: 10px;
+}
+
+.sidebar span {
+    font-size: 12px;
+}
+
+.sidebar .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.sidebar .nav-item span {
+    font-size: 12px;
+    color: #BABABA;
+}
+
+.sidebar .nav-button img {
+    width: 75px;
+    height: 75px;
+    pointer-events: none;
+    filter: brightness(150%);
+}
+
+/* ===== Conteúdo principal ===== */
+.content {
+    width: 100%;
+    padding: 0;
+}
+
+.content span {
+    font-size: 30px;
+}
+
+.content t {
+    color: #a200ff
+}
+
+.content, .sidebar {
+    transition: opacity .5s ease, transform .5s ease;
+}
+
+/* ===== Seção de boas-vindas ===== */
+.welcome-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    margin-top: 5px;
+    padding: 10px;
+}
+
+.welcome-section img {
+    width: 250px;
+    height: 250px;
+    border-radius: 24px;
+    backdrop-filter: blur(20px);
+}
+
+.welcome-section footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+    margin-right: 10px;
+    position: relative;
+}
+
+.lesson-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    position: relative;
+}
+
+.lesson-info h2 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.lesson-info p {
+    margin-top: 7px;
+    font-size: 18px;
+    color: #E0E0E0;
+}
+
+.lesson-info span {
+    color: #00EAFF;
+    font-size: 24px;
+}
+
+.lesson-info a1 {
+    margin-top: 10px;
+    display: block;
+    width: 100%;
+    font-size: 20px;
+}
+
+.welcome-text {
+    position: relative;
+    color: #E0E0E0;
+}
+
+.welcome-text span {
+    color: #00EAFF;
+    font-size: 45px;
+}
+
+.progress-container {
+    width: 90%;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    margin-bottom: 0;
+    overflow: hidden;
+    margin-right: 10px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #0fa;
+    box-shadow: 0 0 5px #0fa, 0 0 10px #0fa;
+    transition: width 0.4s ease-in-out;
+}
+
+.continue-button {
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #1C2E6C, #3A1F78);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.continue-button:hover {
+    opacity: 0.9;
+}
+/* ===== Seções de cards ===== */
+.cards-section {
+    margin-bottom: 60px;
+}
+
+.cards-section h2 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    backdrop-filter: blur(40px);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 10px;
+    border-radius: 16px;
+}
+
+.card p {
+    font-family: 'Bungee Inline', sans-serif;
+    font-size: 16px;
+    color: white;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== Botões dos cards ===== */
+.card-button {
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    border-radius: 24px;
+    backdrop-filter: blur(40px);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, background 0.3s ease;
+    cursor: pointer;
+    width: 100%;
+}
+
+.card-button img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 10px;
+    border-radius: 16px;
+}
+
+.card-button p {
+    font-family: 'Bungee Inline', sans-serif;
+    font-size: 16px;
+    color: white;
+    margin: 0;
+}
+
+.card-button:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.card-button:active {
+    transform: scale(0.98);
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== Botões da navbar ===== */
+.nav-button {
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    cursor: pointer;
+    padding: 10px;
+    position: relative;
+}
+
+.nav-button:hover .nav-bg,
+.nav-link:hover .nav-bg {
+    background-color: rgb(225, 219, 219);
+}
+
+.nav-button span {
+    font-size: 12px;
+    color: #ffffff;
+    pointer-events: none;
+}
+
+.nav-button:active {
+    transform: scale(0.95);
+}
+
+.icon-wrapper {
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+}
+
+.nav-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 65px;
+    height: 50px;
+    border-radius: 20px;
+    background: rgba(229, 227, 227, 0.487);
+    backdrop-filter: blur(12px);
+    z-index: -1;
+    transition: 0.25s ease;
+}
+
+.nav-button-settings {
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    cursor: pointer;
+    padding: 10px;
+    position: relative;
+}
+
+.nav-button-settings:hover .nav-bg {
+    background-color: rgb(225, 219, 219);
+}
+
+.nav-button-settings img {
+    width: 60px;
+    height: 60px;
+    filter: brightness(150%);
+}
+
+.nav-button-settings span {
+    font-size: 12px;
+    color: #ffffff;
+    pointer-events: none;
+}
+
+.nav-button-settings:active {
+    transform: scale(0.95);
+}
+
+.nav-button-ia {
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    cursor: pointer;
+    padding: 10px;
+    position: relative;
+}
+
+.nav-button-ia img {
+    width: 60px;
+    height: 60px;
+    filter: brightness(150%);
+}
+
+.nav-button-ia span {
+    font-size: 12px;
+    color: #ffffff;
+    pointer-events: none;
+
+}
+
+.nav-button-ia:active {
+    transform: scale(0.95);
+}
+
+.nav-bg-editarPerfil {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 65px;
+    height: 50px;
+    border-radius: 20px;
+    background: rgba(229, 227, 227, 0.487);
+    backdrop-filter: blur(12px);
+    z-index: -1;
+    transition: 0.25s ease;
+}
+
+/* ===== Botão Editar Perfil ===== */
+.profile-button {
+    background: none;
+    border: none;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    transition: opacity 0.3s ease, background 0.3s ease, color 0.3s ease;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.profile-button:hover .nav-bg-editarPerfil {
+    background-color: rgb(225, 219, 219);
+}
+
+.profile-button:active {
+    transform: scale(0.95);
+}
+
+.profile-button img {
+    height: 70px;
+    width: 70px;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 1024px) {
+    body {
+        padding-left: 0;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        justify-content: space-around;
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 16px;
+        padding: 10px 0;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .content {
+        padding: 20px 0 0;
+    }
+
+
+    .welcome-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .welcome-section img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 15px;
+    }
+
+    .card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .card-button img {
+        width: 100px;
+        height: 100px;
+    }
+}

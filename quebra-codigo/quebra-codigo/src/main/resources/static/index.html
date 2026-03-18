@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial - App Educacional</title>
+    <link rel="icon" type="image/png" href="img/home/logoQuebraCodigo.png">
+    <link rel="shortcut icon" type="image/png" href="img/home/logoQuebraCodigo.png">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/textEffects.css">
+    <link rel="stylesheet" href="css/imageEffects.css">
+</head>
+<body>
+<div class="container">
+
+    <!-- Navbar lateral -->
+    <aside class="sidebar slide-left animate-in" data-exit="slide-right-out">
+        <button class="profile-button">
+            <div class="icon-wrapper">
+                <div class="nav-bg-editarPerfil"></div>
+                <img src="img/home/editarPerfilLogo.png" alt="Editar Perfil">
+            </div>
+            <span class="neon-text">Editar<br>Perfil</span>
+        </button>
+
+        <button class="nav-button">
+            <div class="icon-wrapper">
+                <div class="nav-bg"></div>
+                <img src="img/home/homeLogo.png" alt="HomeLogo">
+            </div>
+            <span class="neon-text-light">Home</span>
+        </button>
+
+        <button class="nav-button-settings">
+            <div class="icon-wrapper">
+                <div class="nav-bg"></div>
+                <img src="img/home/settingsLogo.png" alt="Configuração">
+            </div>
+            <span class="neon-text-light">Configuração</span>
+        </button>
+
+        <a href="games/ia.html" class="nav-link" target="_blank" rel="noopener noreferrer">
+            <button class="nav-button-ia">
+                <div class="icon-wrapper">
+                    <div class="nav-bg"></div>
+                    <img src="img/home/logoIA.png" alt="IA">
+                </div>
+                <span class="neon-text-light">Assistente interativo</span>
+            </button>
+        </a>
+
+        <a href="login.html" type="submit" class="nav-button" id="btn-sair">
+            <div class="icon-wrapper">
+                <div class="nav-bg"></div>
+                <img src="img/home/sairLogo.png" alt="Sair">
+            </div>
+            <span class="neon-text-light">Sair</span>
+        </a>
+    </aside>
+
+    <!-- Conteúdo principal (wrapper para escala e caber na tela sem scroll) -->
+    <div class="content-viewport">
+        <div class="content-scalable">
+    <main class="content animate-in fade-in" data-exit="fade-out">
+        <span class="slide-left delay-2 animate-in">Bem vindo, <t>Fulano</t></span>
+
+        <section class="welcome-section animate-in fade-in" data-exit="fade-out">
+            <img src="img/home/iconeLicao.png" alt="Lição" class="zoom-blur delay-1 animate-in">
+            <div class="lesson-info">
+                <h2 class="zoom-blur delay-1 animate-in"><span>Lição 2</span> - Lógica</h2>
+                <p class="zoom-blur delay-2 animate-in">Verdadeiro ou falso?</p>
+
+                <a1 class="zoom-blur delay-2 animate-in">
+                    Dê um superpoder para o seu cérebro! Nossa academia de lógica é o lugar
+                    para treinar a sua mente de um jeito muito legal. <br>Falso ou Verdadeiro? <br>Pense rápido e responda para
+                    passar de fase. Quanto mais você joga, mais rápido você aprende a desvendar todos os segredos da lógica.
+                    <br> Vamos lá, o seu QI vai agradecer!
+                </a1>
+
+                <footer>
+                    <div class="progress-container zoom-blur delay-3 animate-in">
+                        <div class="progress-bar" style="width: 60%;"></div>
+                    </div>
+                    <button class="continue-button zoom-blur delay-3 animate-in" data-exit="zoom-out">
+                        Continuar
+                    </button>
+                </footer>
+            </div>
+        </section>
+
+        <!-- Seção de Jogos -->
+        <section class="cards-section animate-in fade-in" data-exit="fade-out">
+            <h2 class="zoom-blur delay-1 animate-in">Jogos</h2>
+
+            <div class="cards-grid">
+                <a class="card-button glass-rise stagger animate-in" data-exit="zoom-out" style="animation-delay:.1s" href="games/memory/memory.html">
+                    <img src="img/home/jogos/memory.png" alt="Jogo da memória">
+                    <p>Jogo da memória</p>
+                </a>
+
+                <a class="card-button glass-rise stagger animate-in" data-exit="zoom-out" style="animation-delay:.2s" href="games/connect4/connect4.html">
+                    <img src="img/home/jogos/connect4.png" alt="Connect 4">
+                    <p>Connect 4</p>
+                </a>
+
+                <a class="card-button glass-rise stagger animate-in" data-exit="zoom-out" style="animation-delay:.3s" href="games/sudoku/sudoku.html">
+                    <img src="img/home/jogos/sudoku.png" alt="Sudoku">
+                    <p>Sudoku</p>
+                </a>
+
+                <a class="card-button glass-rise stagger animate-in" data-exit="zoom-out" style="animation-delay:.4s" href="games/minesweeper/minesweeper.html">
+                    <img src="img/home/jogos/MINESWEEPER.png" alt="Minesweeper">
+                    <p>Minesweeper</p>
+                </a>
+
+                <a class="card-button glass-rise stagger animate-in" data-exit="zoom-out" style="animation-delay:.5s" href="games/2048/2048.html">
+                    <img src="img/home/jogos/2048.png" alt="2048">
+                    <p>2048</p>
+                </a>
+
+                <a class="card-button glass-rise stagger animate-in" data-exit="zoom-out" style="animation-delay:.6s" href="games/flow-free/flow-free.html">
+                    <img src="img/home/jogos/FLOW FREE.png" alt="Flow Free">
+                    <p>Flow Free</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção de Cursos -->
+        <h2 class="zoom-blur delay-2 animate-in">Cursos</h2>
+
+        <div class="cards-grid">
+            <a class="card-button course-zoom animate-in" data-exit="fade-out" style="animation-delay:.1s" href="courses/course.html?curso=python">
+                <img src="img/home/cursos/PYTHON.png" alt="Python">
+                <p>Python</p>
+            </a>
+
+            <a class="card-button course-zoom animate-in" data-exit="fade-out" style="animation-delay:.2s" href="courses/course.html?curso=cpp">
+                <img src="img/home/cursos/C++.png" alt="C++">
+                <p>C++</p>
+            </a>
+
+            <a class="card-button course-zoom animate-in" data-exit="fade-out" style="animation-delay:.3s" href="courses/course.html?curso=html">
+                <img src="img/home/cursos/HTML.png" alt="HTML">
+                <p>HTML</p>
+            </a>
+
+            <a class="card-button course-zoom animate-in" data-exit="fade-out" style="animation-delay:.4s" href="courses/course.html?curso=java">
+                <img src="img/home/cursos/JAVA.png" alt="Java">
+                <p>Java</p>
+            </a>
+
+            <a class="card-button course-zoom animate-in" data-exit="fade-out" style="animation-delay:.5s" href="courses/course.html?curso=javascript">
+                <img src="img/home/cursos/JAVASCRIPT.png" alt="JavaScript">
+                <p>JavaScript</p>
+            </a>
+
+            <a class="card-button course-zoom animate-in" data-exit="fade-out" style="animation-delay:.6s" href="courses/course.html?curso=typescript">
+                <img src="img/home/cursos/TYPESCRIPT.png" alt="TypeScript">
+                <p>TypeScript</p>
+            </a>
+        </div>
+
+        <script type="module">
+            import { setUser, clearUser } from "/js/auth.js";
+
+            const form = document.getElementById("login-form");
+            if (form) {
+                form.addEventListener("submit", (e) => {
+                    e.preventDefault();
+                    const username = e.target.elements["username"]?.value?.trim();
+                    if (!username) return;
+                    setUser(username);
+                    location.href = "/games/sudoku.html?v=2025.11.06";
+                });
+            }
+
+            const btnSair = document.getElementById("btn-sair");
+            if (btnSair) {
+                btnSair.addEventListener("click", function() {
+                    clearUser();
+                    window.location.href = "/login.html";
+                });
+            }
+        </script>
+
+        <!-- ANIMAÇÕES DE SAÍDA -->
+        <script>
+            document.querySelectorAll("a, button").forEach(el => {
+                el.addEventListener("click", function (e) {
+
+                    const href = el.getAttribute("href");
+
+                    if (!href || href.startsWith("#") || el.target === "_blank") return;
+
+                    e.preventDefault();
+
+                    document.querySelectorAll("[data-exit]").forEach(elemento => {
+                        const anim = elemento.dataset.exit;
+                        if (anim) elemento.classList.add(anim);
+                    });
+
+                    setTimeout(() => {
+                        window.location.href = href;
+                    }, 800);
+                });
+            });
+        </script>
+    </main>
+        </div>
+    </div>
+</div>
+<script src="js/home-fit.js"></script>
+</body>
+</html>

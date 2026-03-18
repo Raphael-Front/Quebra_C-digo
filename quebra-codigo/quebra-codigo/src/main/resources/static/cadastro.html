@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="css/cadastro.css"/>
+    <link rel="stylesheet" href="css/animate.css">
+</head>
+<body>
+<main class="page-container">
+
+    <header class="form-header">
+        <a href="login.html" class="go-back slide-left delay-2" id="go-back" aria-label="Voltar">
+            <img src="img/games/sidebar-topbar/setaVoltar.png" alt="Botão retornar para a Home">
+        </a>
+        <h1 class="form-title zoom-blur delay-2">Faça seu cadastro</h1>
+    </header>
+
+    <form class="register-form glass-rise delay-3">
+
+        <div class="name-group">
+            <div class="input-wrapper slide-left delay-3">
+                <input type="text" id="first-name" placeholder="Primeiro nome" />
+            </div>
+
+            <div class="input-wrapper slide-left delay-3">
+                <input type="text" id="last-name" placeholder="Último nome" />
+            </div>
+        </div>
+
+        <div class="input-wrapper icon-left slide-left delay-3">
+            <span class="icon">📅</span>
+            <input type="text" placeholder="Data de nascimento: dd/mm/aaa" />
+        </div>
+
+        <div class="input-wrapper icon-left slide-left delay-3">
+            <span class="icon">✉️</span>
+            <input type="email" placeholder="Email@exemplo.com" />
+        </div>
+
+        <div class="input-wrapper icon-left slide-left delay-3">
+            <span class="icon">👤</span>
+            <input type="text" placeholder="Usuário" />
+        </div>
+
+        <div class="input-wrapper icon-left slide-left delay-3">
+            <span class="icon">🔒</span>
+            <input type="password" placeholder="Senha" />
+        </div>
+
+        <div class="social-section fade-in delay-7">
+            <p>Continuar com</p>
+
+            <div class="social-icons zoom-blur delay-8">
+                <img src="img/login/Google Logo 1.png" alt="Google" />
+            </div>
+
+            <button type="submit" class="submit-button zoom-blur delay-9" id="criarConta-button">
+                Criar conta
+            </button>
+        </div>
+
+    </form>
+    <script>
+        document.getElementById("back-button").addEventListener("click", function() {
+            window.location.href="login.html"
+        })
+    </script>
+</main>
+</body>
+</html>

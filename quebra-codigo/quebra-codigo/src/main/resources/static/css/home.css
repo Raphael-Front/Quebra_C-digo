@@ -1,0 +1,648 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Estrutura geral ===== */
+body {
+    font-family: 'Roboto', 'Sofia Sans', sans-serif;
+    color: #fff;
+    background: linear-gradient(180deg,
+    #0A0F2C 0%,
+    #111A3A 20%,
+    #1C2E6C 45%,
+    #3A1F78 70%,
+    #5C2D91 100%);
+    height: 100vh;
+    padding-left: 120px;
+    overflow: hidden;
+}
+
+h2 {
+    margin-top: 8px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1920px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 10px 12px;
+    position: relative;
+}
+
+.container a {
+    text-decoration: none;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100px;
+    min-height: 100vh;
+    max-height: 100vh;
+    padding: 16px 0;
+    background: rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.sidebar .profile-icon {
+    width: 23px;
+    height: 23px;
+    background: #BABABA;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.sidebar p {
+    font-size: 12px;
+    color: #BABABA;
+    margin-bottom: 10px;
+}
+
+.sidebar span {
+    font-size: 12px;
+}
+
+.sidebar .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.sidebar .nav-item span {
+    font-size: 12px;
+    color: #BABABA;
+}
+
+.sidebar .nav-button img,
+.nav-link .nav-button img {
+    width: 56px;
+    height: 56px;
+    max-width: 100%;
+    object-fit: contain;
+    pointer-events: none;
+    filter: brightness(150%);
+}
+
+/* ===== Viewport e escala (caber na tela sem scroll) ===== */
+.content-viewport {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.content-scalable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform-origin: top left;
+}
+
+/* ===== Conteúdo principal ===== */
+.content {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    overflow-x: hidden;
+    min-width: 0;
+}
+
+.content > span {
+    font-size: 30px;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.content t {
+    color: #a200ff
+}
+
+.content, .sidebar {
+    transition: opacity .5s ease, transform .5s ease;
+}
+
+/* ===== Seção de boas-vindas (box Lição / cérebro) – reduzida para caber Jogos + Cursos sem scroll ===== */
+.welcome-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 18px;
+    margin-top: 2px;
+    padding: 6px 10px;
+}
+
+.welcome-section img {
+    width: 160px;
+    height: 160px;
+    border-radius: 18px;
+    backdrop-filter: blur(20px);
+}
+
+.welcome-section footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 6px;
+    margin-right: 8px;
+    position: relative;
+}
+
+.lesson-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    position: relative;
+}
+
+.lesson-info h2 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.lesson-info p {
+    margin-top: 4px;
+    font-size: 15px;
+    color: #E0E0E0;
+}
+
+.lesson-info span {
+    color: #00EAFF;
+    font-size: 20px;
+}
+
+.lesson-info a1 {
+    margin-top: 6px;
+    display: block;
+    width: 100%;
+    font-size: 15px;
+    line-height: 1.35;
+}
+
+.welcome-text {
+    position: relative;
+    color: #E0E0E0;
+}
+
+.welcome-text span {
+    color: #00EAFF;
+    font-size: 45px;
+}
+
+.progress-container {
+    width: 90%;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    margin-bottom: 0;
+    overflow: hidden;
+    margin-right: 8px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #0fa;
+    box-shadow: 0 0 5px #0fa, 0 0 10px #0fa;
+    transition: width 0.4s ease-in-out;
+}
+
+.continue-button {
+    padding: 10px 20px;
+    font-size: 14px;
+    background: linear-gradient(135deg, #1C2E6C, #3A1F78);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+.continue-button:hover {
+    opacity: 0.9;
+}
+/* ===== Seções de cards ===== */
+.cards-section {
+    margin-bottom: 10px;
+}
+
+.cards-section h2 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Cursos: mesmo tamanho e peso do título Jogos */
+.content > h2 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+    width: 100%;
+}
+
+/* ===== Seção de cursos (inspirada no W3Schools) ===== */
+.courses-section {
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+.courses-section h2 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.course-card {
+    background: rgba(7, 10, 40, 0.9);
+    border-radius: 18px;
+    padding: 20px 24px;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.course-header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 10px;
+}
+
+.course-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.course-tag {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: #c1c7ff;
+}
+
+.course-card p {
+    font-size: 15px;
+    color: #E0E0E0;
+    margin-bottom: 16px;
+}
+
+.course-cta {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #00EAFF;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    background: rgba(16, 24, 80, 0.95);
+}
+
+.course-python {
+    border-left: 4px solid #FFE873;
+}
+
+.course-cpp {
+    border-left: 4px solid #00599C;
+}
+
+.course-html {
+    border-left: 4px solid #E34F26;
+}
+
+.course-java {
+    border-left: 4px solid #F89820;
+}
+
+.course-js {
+    border-left: 4px solid #F7DF1E;
+}
+
+.course-ts {
+    border-left: 4px solid #3178C6;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    backdrop-filter: blur(40px);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 10px;
+    border-radius: 16px;
+}
+
+.card p {
+    font-family: 'Bungee Inline', sans-serif;
+    font-size: 16px;
+    color: white;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== Botões dos cards ===== */
+.card-button {
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    border-radius: 20px;
+    backdrop-filter: blur(40px);
+    text-align: center;
+    padding: 10px 12px;
+    transition: transform 0.3s ease, background 0.3s ease;
+    cursor: pointer;
+    width: 100%;
+}
+
+.card-button img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 6px;
+    border-radius: 14px;
+}
+
+/* Cursos: preservar proporção dos logos (ex: Java) */
+.course-zoom img {
+    width: auto;
+    height: 120px;
+    object-fit: contain;
+}
+
+.card-button p {
+    font-family: 'Bungee Inline', sans-serif;
+    font-size: 16px;
+    color: white;
+    margin: 0;
+}
+
+.card-button:hover {
+    transform: scale(1.05);
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.card-button:active {
+    transform: scale(0.98);
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== Botões da navbar ===== */
+.nav-button {
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    cursor: pointer;
+    padding: 10px;
+    position: relative;
+}
+
+.nav-button:hover .nav-bg,
+.nav-link:hover .nav-bg {
+    background-color: rgb(225, 219, 219);
+}
+
+.nav-button span {
+    font-size: 12px;
+    color: #ffffff;
+    pointer-events: none;
+}
+
+.nav-button:active {
+    transform: scale(0.95);
+}
+
+.icon-wrapper {
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+}
+
+.nav-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 56px;
+    height: 44px;
+    border-radius: 16px;
+    background: rgba(229, 227, 227, 0.487);
+    backdrop-filter: blur(12px);
+    z-index: -1;
+    transition: 0.25s ease;
+}
+
+.nav-button-settings {
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    cursor: pointer;
+    padding: 10px;
+    position: relative;
+}
+
+.nav-button-settings:hover .nav-bg {
+    background-color: rgb(225, 219, 219);
+}
+
+.nav-button-settings img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    filter: brightness(150%);
+}
+
+.nav-button-settings span {
+    font-size: 12px;
+    color: #ffffff;
+    pointer-events: none;
+}
+
+.nav-button-settings:active {
+    transform: scale(0.95);
+}
+
+.nav-button-ia {
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.8;
+    cursor: pointer;
+    padding: 10px;
+    position: relative;
+}
+
+.nav-button-ia img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    filter: brightness(150%);
+}
+
+.nav-button-ia span {
+    font-size: 12px;
+    color: #ffffff;
+    pointer-events: none;
+
+}
+
+.nav-button-ia:active {
+    transform: scale(0.95);
+}
+
+.nav-bg-editarPerfil {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 56px;
+    height: 44px;
+    border-radius: 16px;
+    background: rgba(229, 227, 227, 0.487);
+    backdrop-filter: blur(12px);
+    z-index: -1;
+    transition: 0.25s ease;
+}
+
+/* ===== Botão Editar Perfil ===== */
+.profile-button {
+    background: none;
+    border: none;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    transition: opacity 0.3s ease, background 0.3s ease, color 0.3s ease;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.profile-button:hover .nav-bg-editarPerfil {
+    background-color: rgb(225, 219, 219);
+}
+
+.profile-button:active {
+    transform: scale(0.95);
+}
+
+.profile-button img {
+    height: 56px;
+    width: 56px;
+    object-fit: contain;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 1024px) {
+    body {
+        padding-left: 0;
+        overflow-y: auto;
+        min-height: 100vh;
+        height: auto;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        justify-content: space-around;
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 16px;
+        padding: 10px 0;
+        max-height: none;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        height: auto;
+    }
+
+    .content-viewport {
+        overflow-y: visible;
+        flex: none;
+    }
+
+    .content-scalable {
+        position: static;
+        transform: none !important;
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .content {
+        padding: 20px 0 0;
+    }
+
+    .welcome-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .welcome-section img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 15px;
+    }
+
+    .card-button img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .course-zoom img {
+        height: 100px;
+    }
+}
